@@ -1,8 +1,10 @@
 **Português** · [English](README.en.md)
 
-# Políticas periódicas de estoque (s, S) sob demanda incerta
+# Avaliação de políticas periódicas de estoque (s, S) sob demanda incerta: simulação e otimização por busca em grade
 
-Painel interativo, simulador animado e resumo executivo do TCC *Avaliação de políticas periódicas de estoque (s, S) sob demanda incerta*, de Renan Habib Yassin Barbosa (Engenharia de Computação, Centro Universitário Ibmec).
+Apresentação bilíngue, painel interativo, simulador animado e resumo executivo da monografia de Renan Habib Yassin Barbosa (Bacharelado em Engenharia de Computação, Centro Universitário Ibmec, 2026).
+
+Este repositório contém materiais de apresentação e não inclui a monografia completa.
 
 **Acesse online:** https://rbarbosarj.github.io/avaliacao-politicas-periodicas-estoque-s-s-pages/
 
@@ -27,7 +29,7 @@ Experimento principal: k = 10, 30 cenários de teste independentes da calibraç�
 
 | Caminho | Conteúdo |
 |---|---|
-| `site/index.html` | Página de apresentação em português e inglês |
+| `site/index.html` | Página bilíngue com pergunta, objetivo, método, resultados, conclusão e escopo |
 | `site/painel.html` | Painel interativo: referência × calibrada, Fronteira de Pareto, decomposição de custos e simulador de 365 períodos com as demandas oficiais |
 | `site/cockpit.html` | Simulador animado período a período (t = 1 a 365) |
 | `site/resumo-executivo.pdf` | Resumo executivo de 2 páginas |

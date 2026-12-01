@@ -1,8 +1,10 @@
 [Português](README.md) · **English**
 
-# Periodic (s, S) inventory policies under uncertain demand
+# Evaluation of periodic (s, S) inventory policies under uncertain demand: simulation and grid-search optimization
 
-Interactive panel, animated simulator and executive summary of the undergraduate thesis *Avaliação de políticas periódicas de estoque (s, S) sob demanda incerta* (Evaluation of periodic (s, S) inventory policies under uncertain demand), by Renan Habib Yassin Barbosa (Computer Engineering, Centro Universitário Ibmec).
+Bilingual presentation, interactive panel, animated simulator and executive summary of Renan Habib Yassin Barbosa's undergraduate monograph (Computer Engineering, Centro Universitário Ibmec, 2026).
+
+This repository contains presentation materials and does not include the full monograph.
 
 **Open online:** https://rbarbosarj.github.io/avaliacao-politicas-periodicas-estoque-s-s-pages/#en
 
@@ -27,7 +29,7 @@ Main experiment: k = 10, 30 test scenarios independent of the calibration. Savin
 
 | Path | Content |
 |---|---|
-| `site/index.html` | Presentation page in Portuguese and English |
+| `site/index.html` | Bilingual page with research question, objective, method, results, conclusion and scope |
 | `site/painel.html` | Interactive panel: reference × calibrated, Pareto frontier, cost decomposition and a 365-period simulator using the official demand |
 | `site/cockpit.html` | Animated period-by-period simulator (t = 1 to 365) |
 | `site/resumo-executivo.pdf` | Two-page executive summary |
