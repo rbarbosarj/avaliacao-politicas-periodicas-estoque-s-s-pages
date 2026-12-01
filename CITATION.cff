@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite-o como abaixo. / If you use this material, please cite it as below."
+type: software
+title: "Avaliação de políticas periódicas de estoque (s, S) sob demanda incerta: painel interativo e simulador animado"
+authors:
+  - family-names: "Barbosa"
+    given-names: "Renan Habib Yassin"
+    affiliation: "Centro Universitário Ibmec"
+repository-code: "https://github.com/rbarbosarj/avaliacao-politicas-periodicas-estoque-s-s-pages"
+url: "https://rbarbosarj.github.io/avaliacao-politicas-periodicas-estoque-s-s-pages/"
+abstract: "Painel interativo, simulador animado e resumo executivo da monografia de Bacharelado em Engenharia de Computação (Ibmec, 2026). / Interactive panel, animated simulator and executive summary of the undergraduate thesis (Computer Engineering, Ibmec, 2026)."
+keywords: [estoque, política (s, S), simulação, busca em grade, inventory, simulation, grid search]
