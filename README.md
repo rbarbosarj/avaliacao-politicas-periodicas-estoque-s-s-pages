@@ -2,9 +2,9 @@
 
 # Avaliação de políticas periódicas de estoque (s, S) sob demanda incerta: simulação e otimização por busca em grade
 
-Apresentação bilíngue, painel interativo, simulador animado e resumo executivo da monografia de Renan Habib Yassin Barbosa (Bacharelado em Engenharia de Computação, Centro Universitário Ibmec, 2026).
+Site bilíngue de apoio à monografia de Renan Habib Yassin Barbosa (Engenharia de Computação, Centro Universitário Ibmec, 2026). Reúne uma síntese do estudo, um painel interativo, um simulador animado e um resumo executivo.
 
-Este repositório contém materiais de apresentação e não inclui a monografia completa.
+O site complementa a monografia; o documento integral não está incluído neste repositório.
 
 **Acesse online:** https://rbarbosarj.github.io/avaliacao-politicas-periodicas-estoque-s-s-pages/
 
@@ -14,7 +14,7 @@ Este repositório contém materiais de apresentação e não inclui a monografia
 
 ## Resultado principal
 
-No experimento principal (k = 10; 30 cenários de teste), a política calibrada (10, 30) teve custo médio de 43.606,53 contra 45.515,23 da referência (15, 40): economia pareada de 1.908,70 u.m. (4,19%; IC 95%: 1.829,64 a 1.987,76). Em contrapartida, o atendimento caiu de 99,70% para 98,14%.
+No experimento principal (k = 10; 30 cenários de teste), a política calibrada (10, 30) apresentou custo médio de 43.606,53, ante 45.515,23 para a política de referência (15, 40). A economia pareada foi de 1.908,70 u.m. (4,19%; IC de 95%: 1.829,64 a 1.987,76), acompanhada por uma redução no atendimento médio, de 99,70% para 98,14%.
 
 | Política | Custo médio (u.m.) | Economia pareada (IC 95%) | Atendimento médio | Vendas perdidas médias (un.) |
 |---|---:|---:|---:|---:|
@@ -23,7 +23,7 @@ No experimento principal (k = 10; 30 cenários de teste), a política calibrada 
 | Calibrada com atendimento ≥ 98% (15, 30) | 44.261,67 | 1.253,57 (2,75%) [1.206,87; 1.300,27] | 99,57% | 15,83 |
 | Calibrada, grade fina (10, 23) | 43.145,33 | 2.369,90 (5,21%) [2.280,22; 2.459,58] | 97,32% | 98,57 |
 
-Experimento principal: k = 10, 30 cenários de teste independentes da calibração. Economia = custo da referência − custo da política, em comparação pareada, com IC t de 95%.
+Experimento principal: k = 10; 30 cenários de teste independentes da calibração. A economia corresponde à diferença pareada entre o custo da referência e o custo da política, com intervalo de confiança t de 95%.
 
 ## O que há neste repositório
 
@@ -35,12 +35,12 @@ Experimento principal: k = 10, 30 cenários de teste independentes da calibraç�
 | `site/resumo-executivo.pdf` | Resumo executivo de 2 páginas |
 | `site/assets/` | Figuras do estudo e capturas dos aplicativos |
 
-As interfaces dos aplicativos estão em português.
+As interfaces dos aplicativos estão disponíveis em português.
 
 ## Como usar
 
 - **Online:** abra o endereço acima.
-- **Offline:** em *Code > Download ZIP*, extraia e abra `site/index.html` no navegador. Os aplicativos não fazem requisições de rede.
+- **Offline:** em *Code > Download ZIP*, baixe e extraia o pacote; em seguida, abra `site/index.html` no navegador. Os aplicativos não fazem requisições externas.
 
 ## Escopo
 
