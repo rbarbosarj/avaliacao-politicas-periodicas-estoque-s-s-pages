@@ -2,9 +2,9 @@
 
 # Evaluation of periodic (s, S) inventory policies under uncertain demand: simulation and grid-search optimization
 
-Bilingual presentation, interactive panel, animated simulator and executive summary of Renan Habib Yassin Barbosa's undergraduate monograph (Computer Engineering, Centro Universitário Ibmec, 2026).
+A bilingual companion to Renan Habib Yassin Barbosa's undergraduate monograph (Computer Engineering, Centro Universitário Ibmec, 2026). It brings together a study overview, an interactive panel, an animated simulator and an executive summary.
 
-This repository contains presentation materials and does not include the full monograph.
+The website complements the monograph; the full document is not included in this repository.
 
 **Open online:** https://rbarbosarj.github.io/avaliacao-politicas-periodicas-estoque-s-s-pages/#en
 
@@ -14,7 +14,7 @@ This repository contains presentation materials and does not include the full mo
 
 ## Main result
 
-In the main experiment (k = 10; 30 test scenarios), the calibrated policy (10, 30) had a mean cost of 43,606.53 versus 45,515.23 for the reference (15, 40): paired savings of 1,908.70 m.u. (4.19%; 95% CI: 1,829.64 to 1,987.76). In return, the service level fell from 99.70% to 98.14%.
+In the main experiment (k = 10; 30 test scenarios), the calibrated policy (10, 30) had a mean cost of 43,606.53, compared with 45,515.23 for the reference policy (15, 40). Paired savings were 1,908.70 m.u. (4.19%; 95% CI: 1,829.64 to 1,987.76), alongside a decrease in mean service level from 99.70% to 98.14%.
 
 | Policy | Mean cost (m.u.) | Paired savings (95% CI) | Mean service level | Mean lost sales (units) |
 |---|---:|---:|---:|---:|
@@ -35,12 +35,12 @@ Main experiment: k = 10, 30 test scenarios independent of the calibration. Savin
 | `site/resumo-executivo.pdf` | Two-page executive summary |
 | `site/assets/` | Study figures and app screenshots |
 
-The app interfaces are in Portuguese.
+The app interfaces are available in Portuguese.
 
 ## How to use
 
 - **Online:** open the address above.
-- **Offline:** use *Code > Download ZIP*, extract it and open `site/index.html` in a browser. The apps make no network requests.
+- **Offline:** select *Code > Download ZIP*, extract the archive and open `site/index.html` in a browser. The apps make no external network requests.
 
 ## Scope
 
